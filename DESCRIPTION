@@ -34,7 +34,8 @@ Imports:
     Hmisc,
     ggcorrplot,
     plotly,
-    pwrss
+    pwrss,
+    boot
 RoxygenNote: 7.3.3
 Suggests:
     knitr,

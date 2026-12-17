@@ -571,6 +571,8 @@ mirrorstoolkit::OLS_wrapper(
   variable_of_interest_formal_name = variable_list_formal
 )
 ```
+
+To compute power, a with_power option can be enabled
 ```{r}
 mirrorstoolkit::OLS_wrapper(
   data = df_disease,
@@ -582,6 +584,18 @@ mirrorstoolkit::OLS_wrapper(
   variable_distribution = c("normal","normal","normal","normal","normal")
 )
 ```
+
+A leave-one-out cross validation function is provided separately. The response_sd might be different for the same response variable due to NAs in the original table, please be aware.
+
+```{r}
+mirrorstoolkit::OLS_loocv_wrapper(
+  data = df_disease,
+  response = "duration_before_diagnosis",
+  variable_of_interest = variable_list,
+  adjustments = adjustments
+)
+```
+
 
 # Summarize association studies
 

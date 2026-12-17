@@ -1,4 +1,4 @@
 # License
 
-    YEAR: 2025
-    COPYRIGHT HOLDER: Yihao Li
+YEAR: 2025\
+COPYRIGHT HOLDER: Yihao Li\

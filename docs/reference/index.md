@@ -2,6 +2,10 @@
 
 ## All functions
 
+- [`OLS_loocv_test()`](https://alexliyihao.github.io/mirrorstoolkit_r/reference/OLS_loocv_test.md)
+  : Ordinary Linear Regression leave-one-out cross validation
+- [`OLS_loocv_wrapper()`](https://alexliyihao.github.io/mirrorstoolkit_r/reference/OLS_loocv_wrapper.md)
+  : Ordinary Linear Regression leave-one-out cross validation wrapper
 - [`OLS_wrapper()`](https://alexliyihao.github.io/mirrorstoolkit_r/reference/OLS_wrapper.md)
   : Ordinary Linear Regression wrapper with multi variable of interest
   and stratification

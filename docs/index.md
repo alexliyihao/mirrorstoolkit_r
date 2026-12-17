@@ -49,6 +49,6 @@ I’ll keep growing this one. Along with its Python counterpart
 # Acknowledgements
 
 All the code are abstracted from my daily task in: - Gissette Soffer Lab
-(Division of Preventive Medicine, Dept. of Medicine, CUIMC)  
+(Division of Preventive Medicine, Dept. of Medicine, CUIMC)\
 - Badri Vardarajan Lab (Gertrude H. Sergievsky Center, Dept. of
 Neurology, CUIMC)
